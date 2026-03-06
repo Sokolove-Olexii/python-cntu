@@ -1,4 +1,4 @@
-import math
+# import math
 
 # 1
 # x = int(input("Введіть число: \n"))
@@ -15,9 +15,9 @@ import math
 #         print(z)
 
 # # 2
-# n = [1,2,3,4,5]
-# n.reverse()
-# print(n)
+n = input("Введіть число n: ")
+reversed_n = n[::-1]
+print("Число у зворотному порядку:", reversed_n)
 
 # 3
 # N = int(input("Введіть кількість елементів N:\n"))
@@ -48,4 +48,10 @@ import math
 #     print("Від'ємних елементів немає")
 
 # print("Сума від'ємних елементів:", sum_negative)
-# print("Додатні елементи:", positives)
+# # print("Додатні елементи:", positives)
+
+# x = 1
+
+# if(x < 0) {
+    
+# }
