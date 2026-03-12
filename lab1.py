@@ -20,35 +20,35 @@ reversed_n = n[::-1]
 print("Число у зворотному порядку:", reversed_n)
 
 # 3
-# N = int(input("Введіть кількість елементів N:\n"))
-# A = []
+N = int(input("Введіть кількість елементів N:\n"))
+A = []
 
-# print('Введіть цілі числа по черзі:')
-# for i in range(N):
-#     elem = int(input())
-#     A.append(elem)
+print('Введіть цілі числа по черзі:')
+for i in range(N):
+    elem = int(input())
+    A.append(elem)
 
-# print("Ваш масив:", A)
+print("Ваш масив:", A)
 
-# sum_negative = 0
-# negatives = []
-# positives = []
+sum_negative = 0
+negatives = []
+positives = []
 
-# for x in A:
-#     if x < 0:
-#         sum_negative = sum_negative + x
-#         negatives.append(x)
-#     elif x > 0:
-#         positives.append(x)
+for x in A:
+    if x < 0:
+        sum_negative = sum_negative + x
+        negatives.append(x)
+    elif x > 0:
+        positives.append(x)
 
-# if len(negatives) > 0:
-#     max_neg = max(negatives)
-#     print("Максимальний від'ємний елемент:", max_neg)
-# else:
-#     print("Від'ємних елементів немає")
+if len(negatives) > 0:
+    max_neg = max(negatives)
+    print("Максимальний від'ємний елемент:", max_neg)
+else:
+    print("Від'ємних елементів немає")
 
-# print("Сума від'ємних елементів:", sum_negative)
-# # print("Додатні елементи:", positives)
+print("Сума від'ємних елементів:", sum_negative)
+print("Додатні елементи:", positives)
 
 # x = 1
 
